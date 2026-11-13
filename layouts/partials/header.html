@@ -1,4 +1,5 @@
-<header>
+<header class="site-header">
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <div id="overlay">
         <ul class="text-center list-none text-white text-3xl">
             {{ range .Site.Menus.main }}
@@ -10,17 +11,18 @@
             {{ end }}
         </ul>
     </div>
-    <nav class="flex items-center justify-between flex-wrap bg-opacity-100 p-8">
+    <nav aria-label="Primary navigation" class="flex items-center justify-between flex-wrap bg-opacity-100 p-8">
         <div class="flex items-center flex-shrink-0 text-xl text-grey-900 mr-6">
             <a href="{{ .Site.BaseURL }}"><img alt="{{ .Site.Params.logo.alt }}"
                     class="{{ .Site.Params.logo.size }} mr-3" src="{{ .Site.Params.logo.main | relURL }}"></a>
         </div>
         <div class="block lg:hidden">
-            <div id="hamburgerbtn" class="flex cursor-pointer items-center w-14 h-10 py-2 rounded mopen">
+            <button id="hamburgerbtn" type="button" aria-controls="mobileMenu" aria-expanded="false"
+                aria-label="Open navigation" class="flex cursor-pointer items-center w-14 h-10 py-2 rounded mopen">
                 <span class="top"></span>
                 <span class="middle"></span>
                 <span class="bottom"></span>
-            </div>
+            </button>
         </div>
         <div class="hidden w-full block flex-grow lg:flex lg:items-center lg:w-auto" id="mobileMenu">
             <div class="text-lg lg:flex-grow">

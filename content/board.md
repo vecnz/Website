@@ -1,30 +1,25 @@
----
-title: 'Board'
----
++++
+title = "Board"
+description = "Meet the Victoria Engineering Club executive board."
++++
 
 ## President
-- Arnav Dogra
+- Rohit
 
 ## Vice President
-- Izzy Isaacs
+- Angela
 
 ## Secretary
-- Z'arn Payne
+- Trinisha
 
 ## Treasurer
-- Alex Pol
+- Jane
 
-## Engagement Lead
-- Abia
+## Engagements
+- Deepika
 
 ## General Executives
-- Leon Bowie
-- Tristan Basinnag
-- Quinten Smit
-- Isaac Young
-- Sofie
-- Jared Le Roy De Saint Rene 
-- Ava Rider
-
-## University Staff Delegate
-- Howard Lukefahr
+- Arie
+- Puja
+- Kim Rubi
+- Euan

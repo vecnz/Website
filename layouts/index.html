@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="en-NZ">
 
 <head>
     {{- partial "head.html" . -}}
-    <meta name="description" content="{{ .Site.Params.homepage_meta_tags.meta_og_description }}" />
+    <meta name="description" content="{{ .Site.Params.homepage_meta_tags.meta_description }}" />
     <meta property="og:title" content="{{ .Site.Params.homepage_meta_tags.meta_og_title }}" />
     <meta property="og:type" content="{{ .Site.Params.homepage_meta_tags.meta_og_type }}" />
     <meta property="og:url" content="{{ .Site.Params.homepage_meta_tags.meta_og_url }}" />
-    <meta property="og:image" content='{{ "/img/default.jpg" | relURL }}' />
+    <meta property="og:image" content="{{ .Site.Params.homepage_meta_tags.meta_og_image }}" />
     <meta property="og:description" content="{{ .Site.Params.homepage_meta_tags.meta_og_description }}" />
     <meta name="twitter:card" content="{{ .Site.Params.homepage_meta_tags.meta_twitter_card }}" />
     <meta name="twitter:site" content="{{ .Site.Params.homepage_meta_tags.meta_twitter_site }}" />
@@ -20,7 +20,35 @@
     <div class="scroll-top rounded-full">
         <span class="icon-keyboard_arrow_up text-2xl"></span>
     </div>
-    {{- partial "slide.html" . -}}
+    <main id="main-content">
+        <section class="vec-hero">
+            <div class="vec-hero__content">
+                <p class="vec-eyebrow">Victoria Engineering Club</p>
+                <h1>Build your future in tech.</h1>
+                <p class="vec-hero__lead">
+                    Meet people, learn by doing, and find your place in Wellington's engineering and technology
+                    community.
+                </p>
+                <div class="vec-actions">
+                    <a class="vec-button vec-button--primary" href="{{ .Site.Params.registerURL }}">Join VEC</a>
+                    <a class="vec-button vec-button--secondary" href="{{ "/about/" | relURL }}">Discover VEC</a>
+                </div>
+            </div>
+            <div class="vec-hero__mark" aria-hidden="true">&lt;/&gt;</div>
+        </section>
+
+        <section class="vec-intro" aria-labelledby="why-vec">
+            <p class="vec-eyebrow">Think it. Plan it. Build it.</p>
+            <h2 id="why-vec">A club for curious engineers and makers.</h2>
+            <p>
+                VEC brings students together through practical workshops, social events, industry connections, and
+                constituent clubs. You do not need to be an expert to get involved.
+            </p>
+        </section>
+
+        {{- partial "strip.html" . -}}
+        {{- partial "slide.html" . -}}
+    </main>
     {{- partial "strip.html" . -}}
     {{- partial "footer.html" . -}}
     <script src="{{ "/js/swiper-bundle.min.js" | relURL }}"></script>

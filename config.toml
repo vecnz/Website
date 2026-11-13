@@ -1,7 +1,7 @@
 baseURL = "https://vec.ac.nz"
 title = "VEC"
 author = "Shae West"
-languageCode = "en"
+languageCode = "en-NZ"
 DefaultContentLanguage = "en"
 enableInlineShortcodes = true
 enableRobotsTXT = true
@@ -18,6 +18,7 @@ enableRobotsTXT = true
 [params]
 
   mainSections = ['blog']
+  registerURL = "https://forms.gle/ooUf1NSCgUJV8h4H9"
 
   [params.logo]
     main = "img/logo/logo.svg"
@@ -35,18 +36,18 @@ enableRobotsTXT = true
     fa5 = true
 
   [params.homepage_meta_tags]
-    meta_description = "A Hugo Theme for OSSProject, Companies, Organization..."
+    meta_description = "Victoria Engineering Club connects engineering and technology students at Te Herenga Waka—Victoria University of Wellington."
     meta_og_title = "VEC"
     meta_og_type = "website"
     meta_og_url = "https://vec.ac.nz"
-    meta_og_image = "https://raw.githubusercontent.com/opera7133/tella/master/images/tn.png"
+    meta_og_image = "https://vec.ac.nz/img/default.jpg"
     meta_og_description = "Victoria Engineering Club"
 
 [menu]
   [[menu.main]]
     identifier = "posts"
     name = "Posts"
-    url = "/posts/"
+    url = "/blog/"
     weight = 1
 
   [[menu.main]]
@@ -86,3 +87,21 @@ enableRobotsTXT = true
     url = "https://github.com/vecnz"
     pre = "<i class='icon-github text-2xl'></i>"
       weight = 1
+
+  [[menu.footer]]
+    name = "Instagram"
+    url = "https://www.instagram.com/vec_nz/"
+    pre = "<i class='fab fa-instagram text-2xl'></i>"
+    weight = 2
+
+  [[menu.footer]]
+    name = "LinkedIn"
+    url = "https://www.linkedin.com/company/vecnz/home/"
+    pre = "<i class='fab fa-linkedin text-2xl'></i>"
+    weight = 3
+
+  [[menu.footer]]
+    name = "Facebook"
+    url = "https://www.facebook.com/VictoriaEngineeringClub"
+    pre = "<i class='fab fa-facebook text-2xl'></i>"
+    weight = 4

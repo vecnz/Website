@@ -23,10 +23,11 @@
             var hamburger = document.getElementById("hamburgerbtn");
             var overlay = document.getElementById("overlay");
             var body = document.body;
-
             hamburger.addEventListener("click", function () {
-                overlay.classList.toggle("open");
-                hamburger.classList.toggle("is-open");
+                var isOpen = overlay.classList.toggle("open");
+                hamburger.classList.toggle("is-open", isOpen);
+                hamburger.setAttribute("aria-expanded", isOpen ? "true" : "false");
+                hamburger.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
                 body.classList.toggle("scroll-lock");
             });
         }
@@ -46,7 +47,8 @@
             </div>
             <div class="flex flex-row items-center text-lg">
                 {{ range .Site.Menus.footer }}
-                <a href="{{ .URL }}" class="block mt-4 lg:inline-block lg:mt-0 text-gray-300 hover:text-white mr-8">
+                <a href="{{ .URL }}" title="{{ .Name }}" aria-label="{{ .Name }}"
+                    class="block mt-4 lg:inline-block lg:mt-0 text-gray-300 hover:text-white mr-8">
                     {{ if not .Pre }}
                     {{ .Name }}
                     {{ else }}

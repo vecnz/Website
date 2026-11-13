@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="en-NZ">
 
 <head>
     {{- partial "head.html" . -}}
@@ -12,7 +12,9 @@
         <div class="scroll-top rounded-full">
             <span class="icon-keyboard_arrow_up text-2xl"></span>
         </div>
-        {{- block "main" . }}{{- end }}
+        <div id="main-content">
+            {{- block "main" . }}{{- end }}
+        </div>
     </main>
     {{- partial "footer.html" . -}}
 </body>

@@ -1,4 +1,181 @@
-/* 
- This CSS file is used to override the existing styles of the theme.
- You can change the article headings, fonts, colors, etc.
-*/
+:root {
+    --vec-ink: #17202a;
+    --vec-muted: #52606d;
+    --vec-blue: #0b5cad;
+    --vec-teal: #0f766e;
+    --vec-paper: #f7fafc;
+}
+
+body {
+    color: var(--vec-ink);
+    background: var(--vec-paper);
+}
+
+.site-header {
+    background: rgba(247, 250, 252, 0.96);
+    border-bottom: 1px solid #d9e2ec;
+    position: relative;
+    z-index: 10;
+}
+
+.site-header nav {
+    margin: 0 auto;
+    max-width: 80rem;
+}
+
+.site-header nav a {
+    font-weight: 600;
+}
+
+.skip-link {
+    background: var(--vec-ink);
+    color: white;
+    left: 1rem;
+    padding: 0.75rem 1rem;
+    position: absolute;
+    top: -4rem;
+    z-index: 20;
+}
+
+.skip-link:focus {
+    top: 1rem;
+}
+
+.content a,
+footer a {
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+.content a:hover,
+footer a:hover {
+    color: var(--vec-blue);
+}
+
+.swiper-container {
+    background: var(--vec-ink);
+}
+
+.swiper-slide {
+    min-height: 22rem;
+}
+
+.swiper-slide img {
+    min-height: 22rem;
+    object-fit: cover;
+    width: 100%;
+}
+
+.vec-hero {
+    background: linear-gradient(120deg, #102a43 0%, #0b5cad 58%, #0f766e 100%);
+    color: white;
+    display: flex;
+    gap: 2rem;
+    justify-content: space-between;
+    min-height: 34rem;
+    overflow: hidden;
+    padding: clamp(4rem, 10vw, 8rem) max(1.5rem, calc((100vw - 80rem) / 2));
+    position: relative;
+}
+
+.vec-hero__content {
+    max-width: 46rem;
+    position: relative;
+    z-index: 1;
+}
+
+.vec-eyebrow {
+    color: #81e6d9;
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+}
+
+.vec-hero h1 {
+    font-size: clamp(3rem, 8vw, 6.5rem);
+    font-weight: 900;
+    letter-spacing: -0.06em;
+    line-height: 0.95;
+    margin: 0;
+    max-width: 10ch;
+}
+
+.vec-hero__lead {
+    font-size: clamp(1.1rem, 2vw, 1.4rem);
+    line-height: 1.5;
+    margin: 2rem 0;
+    max-width: 36rem;
+}
+
+.vec-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.vec-button {
+    border: 2px solid transparent;
+    display: inline-block;
+    font-weight: 800;
+    padding: 0.9rem 1.25rem;
+    transition: transform 160ms ease, background-color 160ms ease;
+}
+
+.vec-button:hover {
+    transform: translateY(-2px);
+}
+
+.vec-button--primary {
+    background: #81e6d9;
+    color: #102a43;
+}
+
+.vec-button--secondary {
+    border-color: rgba(255, 255, 255, 0.7);
+}
+
+.vec-hero__mark {
+    align-self: center;
+    color: rgba(255, 255, 255, 0.16);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: clamp(7rem, 20vw, 18rem);
+    font-weight: 900;
+    letter-spacing: -0.15em;
+    line-height: 1;
+    transform: rotate(-8deg);
+}
+
+.vec-intro {
+    margin: 0 auto;
+    max-width: 58rem;
+    padding: 5rem 1.5rem 3rem;
+    text-align: center;
+}
+
+.vec-intro h2 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    line-height: 1;
+    margin: 0 auto 1.25rem;
+}
+
+.vec-intro > p:last-child {
+    color: var(--vec-muted);
+    font-size: 1.15rem;
+    line-height: 1.7;
+    margin: 0 auto;
+    max-width: 42rem;
+}
+
+@media (max-width: 1023px) {
+    .site-header nav {
+        padding: 1.25rem;
+    }
+
+    .vec-hero__mark {
+        display: none;
+    }
+}
